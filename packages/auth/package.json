@@ -1,0 +1,25 @@
+{
+  "name": "@solana-mobile-monorepo-template/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@solana-mobile-monorepo-template/db": "workspace:*",
+    "@solana-mobile-monorepo-template/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@solana-mobile-monorepo-template/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

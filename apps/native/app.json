@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "scheme": "solana-mobile-monorepo-template",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "bundler": "metro"
+    },
+    "name": "solana-mobile-monorepo-template",
+    "slug": "solana-mobile-monorepo-template",
+    "plugins": ["expo-font"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "android": {
+      "package": "com.anonymous.solanamobilemonorepotemplate"
+    }
+  }
+}
